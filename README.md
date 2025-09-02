@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![nature](https://img.shields.io/badge/nature-scientific_reports-blue)](https://arxiv.org/abs/2209.11359)
+[![nature](https://img.shields.io/badge/nature-scientific_reports-blue)](https://www.nature.com/articles/s41598-025-95079-7)
 [![Twitter](https://img.shields.io/twitter/follow/KrishnaswamyLab.svg?style=social)](https://twitter.com/KrishnaswamyLab)
 [![Github Stars](https://img.shields.io/github/stars/KrishnaswamyLab/OrganDonationTTDPrediction.svg?style=social&label=Stars)](https://github.com/KrishnaswamyLab/OrganDonationTTDPrediction/)
 
